@@ -17,8 +17,6 @@ custom icons, logs and stopping the local server, see
 
 Local application for designing elastin-like polypeptide (ELP) / IDP sequences, visualizing their motif arrangements and preparing CALVADOS simulations.
 
-**Status:** Local test candidate. The original full Streamlit app is restored: motif library, custom motifs, drag-and-drop architecture editor, sequence inspection, FASTA download, simulation settings, sequential batch queue, subprocess launch and live progress. CPU/CUDA selection and exit-code reporting have been updated. **Full end-to-end simulation on a real CALVADOS/OpenMM installation is still unverified.**
-
 ## Install (Windows, Linux, or macOS)
 
 **One setup for everyone:** the public installer creates a Conda environment named
@@ -169,3 +167,13 @@ git push origin main
 ```
 
 On another machine, `git pull origin main` retrieves the change. If you want to change just one script, commit only that script instead of all files. Avoid committing the `runs/` outputs or large trajectory data. When sharing an error here, include `python -m calvados_library_builder.diagnostics` output plus the relevant error log. Please do not publish private local filesystem paths or credentials in logs.
+
+## Authors
+Joep Pieter Dols
+Developed for the TU Delft MSc thesis project:
+
+**Computational design of elastin-like proteins (ELPs) using CALVADOS-TEA**
+
+Department of Bionanoscience
+TU Delft
+Nikolina Sostaric Group / Gijsje Koenderink Group
